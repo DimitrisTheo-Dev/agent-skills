@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.3.0 (2026-12-02)
+
+- `vibe-ui` adds a trust and commitment reference for flows that take payment, identity, personal
+  data or a device permission, connect strangers, run a sensitive check or manage a subscription.
+  It covers the counterpart's identity, verification, known providers, permission timing, full
+  prices, proportional confirmation, pending-process status, a route to a person, subscription
+  cancellation, truthful progress and limits on engagement mechanics.
+- Pattern decisions add rows for consequential steps and subscription cancellation. The UX patterns
+  procedure and the routing table point to the new reference.
+- Reference intelligence adds a rule for many references of one flow: study them for behavior and
+  take visual language from one primary reference.
+- The `vibe-ui` description is unchanged, so routing should be unaffected. No routing or comparison
+  eval was run for this change.
+
 ## 2.2.0 (2026-11-26)
 
 - `product-engineering-studio` is cut from about 1,600 lines in 19 files to about 220 in 3. The
