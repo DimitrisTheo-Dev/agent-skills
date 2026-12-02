@@ -14,7 +14,9 @@ requested.
 2. **Choose a representation.** Read [pattern decisions](ux-patterns/pattern-decisions.md). Match
    the task to at most two plausible structures. Evaluate both the useful condition and
    countercondition. Keep the current structure if no alternative solves an observed problem. Do not
-   automatically convert lists into cards or forms into wizards.
+   automatically convert lists into cards or forms into wizards. When the flow takes payment,
+   identity, personal data or a device permission, runs a sensitive check or manages a
+   subscription, also read [trust and commitment](ux-patterns/trust-and-commitment.md).
 3. **Sketch the journey with real content.** Specify information order, main action, secondary
    access, relevant states and narrow-screen composition. For a substantial unsettled direction,
    compare candidates using the same content and data. Use the parent workflow's renders. For

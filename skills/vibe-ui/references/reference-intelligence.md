@@ -52,6 +52,14 @@ explanatory labels around the target. Transfer attention order and grouping, the
 with its own content. Compare the same relationships after the edit. Exact sizes need source
 inspection or measurement; a still image does not establish native behavior.
 
+## Several references for one flow
+
+A search across real products, such as Mobbin, can return many versions of the same flow. Study the
+set for behavior: which steps, states, confirmations and recovery paths recur. Choose one primary
+reference for visual language and record the relationships taken from it. Blending the look of
+several references tends to average them into a generic result. Name any other reference next to
+the single behavior it informs.
+
 ## Without visual references
 
 Do not search for a famous aesthetic to imitate by default. Build an evidence-led direction from:

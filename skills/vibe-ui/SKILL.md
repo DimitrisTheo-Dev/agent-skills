@@ -17,7 +17,7 @@ Own one coherent direction. Read only the reference for each decision that is st
 
 | Decision | Reference |
 | --- | --- |
-| Information order, collections, forms, navigation, first value | [UX patterns](references/ux-patterns.md) |
+| Information order, collections, forms, navigation, first value, trust and payment moments | [UX patterns](references/ux-patterns.md) |
 | Type roles, readability, numbers in tables | [Typography](references/typography.md) |
 | Palette, semantic roles, contrast | [Color](references/color.md) |
 | Density, spacing, corners, borders, elevation | [Geometry](references/geometry.md) |
